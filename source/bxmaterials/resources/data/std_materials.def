@@ -315,7 +315,7 @@ density.unit     : string = "g/cm3"
 state            : string = "solid"
 composition.mode          : string      = "fraction_mass"
 composition.names         : string [6]  = "Silicium" "Oxygen" "Calcium" "Aluminium" "Iron" "Hydrogen"
-composition.fraction_mass : real   [6]  =  0.227915   0.60541  0.04986  0.014245    0.00285 0.09972
+composition.fraction_mass : real   [6]  =  0.34176    0.51716  0.10669  0.02052     0.00850 0.00537
 
 
 [name="std::ptfe" type="material"]
